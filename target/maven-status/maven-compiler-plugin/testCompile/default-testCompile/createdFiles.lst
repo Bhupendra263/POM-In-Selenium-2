@@ -1,0 +1,4 @@
+com\SauceDemo\Pages\SauceDemo.class
+com\SauceDemo\TestCases\VerifyLogin.class
+library\Reusability.class
+utilities\Helper.class
